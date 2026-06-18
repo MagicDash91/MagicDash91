@@ -6,7 +6,9 @@ I build end-to-end AI systems — Large Language Model (LLM) applications, RAG p
 I'm a bilingual (Indonesian/English) trainer with 3+ years of experience, and I teach AI/ML through bootcamps and corporate workshops.
 
 🌐 **Website:** https://michaelwiryaseputra.com
+
 ✍️  **Blog (AI tutorials):** https://michaelwiryaseputra.com/blog
+
 💼 **LinkedIn:** https://www.linkedin.com/in/michael-wiryaseputra
 
 ---
